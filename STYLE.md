@@ -34,6 +34,18 @@ within a minute or two.
 | Width | Content max 1180px, 24px side padding. Below 760px cards stack; below 980px the menu folds into a button. |
 | Brand | Gold circle with an italic φ, then "Philosophical Thought" in the serif. |
 
+## Home page
+
+1. Dark navy hero (eyebrow, two-line serif title, lede, buttons, stats).
+2. **Introduction video** (`INTRO_VIDEO` in content.py) on parchment, right
+   after the hero: the video on the left (7/12 width, rounded, soft shadow,
+   plays on the page with its own controls), and on the right an eyebrow
+   "Start here", a serif heading, one short paragraph and two buttons
+   (red YouTube button, cream "Browse the library"). Stacks on phones.
+   The file lives in `assets/media/`; its poster image is a clean still from
+   the video (no watermark showing).
+3. Explore tiles, then the three latest videos.
+
 ## Video entries (Videos 1–15, 16–30, 31+)
 
 - One full-width card per video, in a single column.

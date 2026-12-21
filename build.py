@@ -195,6 +195,27 @@ def build_posters():
     (OUT / "posters.html").write_text(page("posters.html", "Posters & Documents", body))
 
 
+def intro_section():
+    iv = INTRO_VIDEO
+    if not iv:
+        return ""
+    yt = ext_link(yt_url(iv["youtube_id"]), '<span class="yt-icon" aria-hidden="true"></span>Watch on YouTube', "btn yt") if iv.get("youtube_id") else subscribe_btn()
+    return f"""<section class="wrap section intro">
+  <div class="intro-video">
+    <video controls preload="metadata" playsinline poster="{e(iv['poster'])}">
+      <source src="{e(iv['file'])}" type="video/mp4">
+      Your browser can't play this video. <a href="{e(iv['file'])}">Download it</a>.
+    </video>
+  </div>
+  <div class="intro-text">
+    <p class="eyebrow">{e(iv['eyebrow'])}</p>
+    <h2>{e(iv['title'])}</h2>
+    <p>{e(iv['text'])}</p>
+    <div class="actions">{yt}<a class="btn" href="videos-1-15.html">Browse the library</a></div>
+  </div>
+</section>"""
+
+
 def build_home():
     trads = {v[2] for v in VIDEOS}
     latest = list(enumerate(VIDEOS, 1))[-3:][::-1]
@@ -209,6 +230,7 @@ def build_home():
   <div class="hero-cta"><a class="btn primary" href="videos-1-15.html">Browse the library</a>{subscribe_btn()}<a class="btn ghost" href="posters.html">See the posters</a></div>
   <dl class="stats"><div><dt>{len(VIDEOS)}</dt><dd>video summaries</dd></div><div><dt>{sum(1 for p in POSTERS if p[3])}</dt><dd>research posters</dd></div><div><dt>{len(trads)}</dt><dd>traditions</dd></div></dl>
 </div></section>
+{intro_section()}
 <section class="wrap section">
   <div class="sec-head"><h2>Explore</h2></div>
   <div class="tiles">{''.join(f'<a class="tile" href="{h}"><h3>{t}</h3><p>{e(d)}</p><span class="arrow">→</span></a>' for h, t, d in tiles)}</div>
