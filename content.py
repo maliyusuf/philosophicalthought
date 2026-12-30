@@ -11,7 +11,7 @@ SITE = "Philosophical Thought"
 TAG = "Philosophical thought from around the world (and other related stuff)"
 AUTHOR = "M. Ali Yousuf"
 CONTACT = "mali @ [first letter of John] [first letter of Hopkins] [first letter of University].edu"
-UPDATED = "December 17, 2026"
+UPDATED = "December 30, 2026"
 PLAYLIST_ID = "PLtIUKRnuBVlOL0QYjD5pJhBQsdACP5NQT"   # YouTube playlist holding all the summaries
 CHANNEL_URL = f"https://www.youtube.com/playlist?list={PLAYLIST_ID}"
 
@@ -190,7 +190,18 @@ POSTERS = [
    ("Printable pages · Google Slides", LETTER, "https://docs.google.com/presentation/d/1hlpfSw1JV2oh3c2s4hffYXD4ooIXwQ0VlIDINfW6SxI/edit?usp=sharing"),
    ("Printable pages · PDF", LETTER, "https://drive.google.com/file/d/1U5KhnHgHMUYnnEIOQiLLdphkkY_1-d1V/view?usp=sharing"),
    ("Image prompts · Google Slides", "Prompts used to create the images", "https://docs.google.com/presentation/d/1xK6RnNrm4L7EbPXABBWi9awp6va5c70jmccw_UoEJDI/edit?usp=sharing")], None),
- ("Musical Instruments and Music through History", "Poster 4 · Coming soon", "", [], None),
+ ("Music through History", "Poster 4 · 16 × 20 in panels",
+  "Songs carved in stone, players painted on walls, and rocks that ring. This poster gathers the oldest evidence of music in three bands. Music you can read: notation cut in stone, pressed in clay or cast on bronze, from a tablet for tuning a lyre at Ur and the Hymn to Nikkal at Ugarit to the bells of Marquis Yi, the Seikilos stele and the rock inscription at Kudumiyanmalai in Tamil Nadu. Music you can see: players and instruments painted or carved, from rock paintings in Zimbabwe and a banquet at Thebes to the Mogao Caves, Borobudur, Bonampak and the capitals of Cluny. Places that sound: caves, cliffs and temples where stone rings or echoes, from El Castillo and Ħal Saflieni to Chavín de Huántar and the musical pillars of Hampi.\n\nA timeline then follows how music came to be written, printed and recorded, from al-Farabi's Great Book of Music and Guido of Arezzo's staff to Edison's phonograph and MIDI. A box of disputed claims asks whether we can really hear the Ugarit hymn, whether echoes chose where art was painted, and whether Rosslyn Chapel hides a tune. Every claim is numbered to one of 48 references. Companion poster: Musical Instruments through History.",
+  [("Poster · PDF", "16 × 20 in", "downloads/posters/music-through-history-poster-16x20.pdf"),
+   ("Poster · PowerPoint (editable)", "16 × 20 in", "downloads/posters/music-through-history-poster-16x20-editable.pptx"),
+   ("Printable pages · PDF", "A4 / US Letter, 5 pages", "downloads/posters/music-through-history-a4-pages.pdf"),
+   ("Printable pages · PowerPoint (editable)", "A4 / US Letter, 5 pages", "downloads/posters/music-through-history-a4-pages-editable.pptx")], None),
+ ("Musical Instruments through History", "Poster 5 · 16 × 20 in panels",
+  "What vibrates, who first made it, where it began, and who played it. This poster sorts 34 instruments the way museums do, by what makes the sound: the body itself (bells, gong, balafon, steelpan), skins and sheets (frame drum, kettledrums, tabla), strings (from the lyre, harp and guqin to the oud, kora, sitar, violin and piano), tubes and airflow (from bone flutes, the ney and the shofar to the didgeridoo, sheng, pipe organ, bagpipes and saxophone), and electricity (theremin, electric guitar, Moog synthesizer). It sets that Hornbostel–Sachs system beside two older ones: the four classes of India's Natyashastra and the eight materials of China's Zhouli.\n\nEach instrument gives its inventor, where one is clearly credited, its origin and earliest evidence, and who played it. Disputed claims look at the 43,000-year-old \"Neanderthal flute\" of Divje Babe and a Mesopotamian seal that may show the first lute. Every claim is numbered to one of 56 references. Companion poster: Music through History.",
+  [("Poster · PDF", "16 × 20 in", "downloads/posters/musical-instruments-through-history-poster-16x20.pdf"),
+   ("Poster · PowerPoint (editable)", "16 × 20 in", "downloads/posters/musical-instruments-through-history-poster-16x20-editable.pptx"),
+   ("Printable pages · PDF", "A4 / US Letter, 6 pages", "downloads/posters/musical-instruments-through-history-a4-pages.pdf"),
+   ("Printable pages · PowerPoint (editable)", "A4 / US Letter, 6 pages", "downloads/posters/musical-instruments-through-history-a4-pages-editable.pptx")], None),
 ]
 
 # (title, eyebrow, description, [(button label, url), ...])

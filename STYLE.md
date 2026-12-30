@@ -14,6 +14,7 @@ philosophicalthought/      the GitHub repository
   assets/site.js           mobile menu, infographic viewer, filters, search
   images/infographics/     01.webp, 02.webp ... named by video number
   images/posters/          preview images, named from the poster title (see below)
+  downloads/posters/       poster PDFs and PowerPoints hosted on the site itself
   docs/                    the finished site, published by GitHub Pages
 ```
 
@@ -77,7 +78,9 @@ within a minute or two.
    a **Download** list. Each row is a bold link ("Large poster · PDF") with a
    grey note on size. Order: Large Slides, Large PDF, Printable Slides,
    Printable PDF, Image prompts.
-3. Posters not ready yet are faded with a dashed "Coming soon" badge.
+3. Poster files can live on Google Drive (full links) or in `downloads/posters/`
+   (link as `downloads/posters/<file>`); .pptx links download directly.
+   Posters not ready yet are faded with a dashed "Coming soon" badge.
 4. **YouTube collections**: cards with a gold top edge and pill buttons.
 5. **History courses by my son Haider Ali**: one card with a link list.
 

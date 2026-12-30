@@ -163,7 +163,7 @@ def build_posters():
         soon = not links
         media = (f'<button class="info" data-img="{img}" data-cap="{e(t)}"><img src="{img}" alt="Preview of {e(t)}" loading="lazy"><span class="zoom">View full size</span></button>'
                  if img else f'<div class="poster-ph"><span>{e(t)}</span></div>')
-        dl = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(l)}</a><span>{e(note)}</span></li>' for l, note, u in links)
+        dl = "".join(f'<li><a href="{e(u)}"{" download" if u.endswith(".pptx") else " target=\"_blank\" rel=\"noopener\""}>{e(l)}</a><span>{e(note)}</span></li>' for l, note, u in links)
         cards.append(f"""<article class="poster{' soon' if soon else ''}" id="poster-{i+1}">
   <div class="poster-media">{media}</div>
   <div class="poster-body">
@@ -220,7 +220,7 @@ def build_home():
     trads = {v[2] for v in VIDEOS}
     latest = list(enumerate(VIDEOS, 1))[-3:][::-1]
     tiles = [(f, l, "") for f, l, _, _ in VIDEO_PAGES] + [
-        ("posters.html", "Posters & Documents", "Large-format timelines of sacred history, scripture and burial customs, plus video collections and courses.")]
+        ("posters.html", "Posters & Documents", "Posters on sacred history, scripture, burial customs, music and musical instruments, plus video collections and courses.")]
     tiles = [(f, l, d or ", ".join(v[0] for n, v in enumerate(VIDEOS, 1) if a <= n <= b)[:110] + "…")
              for (f, l, d), (a, b) in zip(tiles, [(p[2], p[3]) for p in VIDEO_PAGES] + [(0, -1)])]
     body = f"""<section class="hero"><div class="wrap hero-inner">
@@ -251,6 +251,7 @@ if __name__ == "__main__":
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     shutil.copytree(ROOT / "images", OUT / "images")
+    shutil.copytree(ROOT / "downloads", OUT / "downloads")   # files hosted on the site itself
     build_videos(); build_posters(); build_home()
     n_info = sum(1 for n in range(1, len(VIDEOS) + 1) if find_image("infographics", f"{n:02d}"))
     print(f"Built {OUT}: {len(VIDEOS)} videos ({n_info} with infographics), {len(POSTERS)} posters.")
